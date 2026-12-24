@@ -1,16 +1,37 @@
-## Hi there 👋
+# Howdy, I'm StormEdwards 🙌
 
-<!--
-**StormEdwards/StormEdwards** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hobbyist developer · Diving into Zig
 
-Here are some ideas to get you started:
+> Security engineer | Swift. Reading source code for fun. Learning Turkish & English. 🍃
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Quick intro
+
+- 🗣️ Speaks Romanian, Danish & a bit of German
+- 🔭 Currently building a data pipeline
+- 🌱 Learning Indonesian and Czech
+- 📍 Based in Pittsburgh, United States
+
+### Toolbox
+
+- Go & PostgreSQL
+- Bash
+- SQL & PostgreSQL
+- C++
+- Zig
+- Python & Flask
+- Scala
+
+### Right now
+
+- 📚 Learning Java and C++
+- 🔨 Building a weekend experiment
+
+### Spoken languages
+
+- Speaks Thai & Turkish
+
+### Interests
+
+- open source
+- distributed systems
+- Linux
